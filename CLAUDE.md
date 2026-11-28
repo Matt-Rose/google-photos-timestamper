@@ -5,6 +5,14 @@ exports from their JSON sidecars, then sorts everything into `ready/`/`sidecars/
 `problems/`. See README.md for user-facing usage; this file is for whoever (human
 or Claude) next touches the code.
 
+## Data sensitivity
+
+The Takeout photo/video export this tool processes is a personal family photo library.
+Treat the export tree and everything derived from it (the extracted export folder,
+`ready/`, `sidecars/`, `problems/`, and any `Photos.sqlite` read by the tools) as private:
+share it only with the repo owner, and never upload or paste any of it to an outside service.
+Routine CLIs here: pixi, exiftool, osxphotos, ffmpeg, sqlite3.
+
 ## Status
 
 Rewritten and hardened (2026-07-26/27) ahead of a real ~750GB family photo
